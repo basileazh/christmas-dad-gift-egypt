@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0A3B49">
+<meta name="description" content="A Christmas surprise for Dad.">
+<title>For Dad</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233A2016'/%3E%3Ccircle cx='32' cy='30' r='15' fill='%23EE7E4C'/%3E%3Cpath d='M6 42c8-6 16 6 26 0s18 6 26 0v16H6z' fill='%23167683'/%3E%3C/svg%3E">
+<style>
+  @font-face {
+    font-family: "Cormorant Garamond";
+    src: url("fonts/cormorant-garamond-latin.woff2") format("woff2");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Cormorant Garamond";
+    src: url("fonts/cormorant-garamond-latin-italic.woff2") format("woff2");
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  :root {
+    --ink: #3A2016;
+    --terracotta: #9C4828;
+    --cream: #FBF2DE;
+    --gold: #F2CD8B;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: #061B24;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+  }
+
+  .poster {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    background: #0B3B49;
+  }
+
+  .poster svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (min-width: 640px) and (min-height: 560px) {
+    body {
+      padding: 24px;
+      background:
+        radial-gradient(120% 90% at 50% 0%, #0D2E3A 0%, #061B24 60%, #04131A 100%);
+    }
+    .poster {
+      width: auto;
+      height: min(900px, calc(100vh - 48px));
+      height: min(900px, calc(100svh - 48px));
+      aspect-ratio: 390 / 844;
+      max-width: 94vw;
+      border-radius: 26px;
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.55),
+        0 6px 18px rgba(0, 0, 0, 0.35),
+        0 0 0 1px rgba(255, 255, 255, 0.07);
+      background: #FDF4E2;
+    }
+  }
+
+  .kicker {
+    font-family: ui-sans-serif, -apple-system, "SF Pro Text", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+    font-weight: 600;
+    font-size: 10.5px;
+    letter-spacing: 2.9px;
+    fill: #96452A;
+  }
+
+  .headline {
+    font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 600;
+    font-size: 99px;
+    letter-spacing: 0.035em;
+    fill: var(--ink);
+  }
+
+  .year {
+    font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 0.46em;
+    fill: var(--terracotta);
+  }
+
+  .message {
+    font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 500;
+    font-size: 21px;
+    fill: var(--cream);
+  }
+
+  .message .em {
+    font-style: italic;
+    fill: var(--gold);
+  }
+
+  .departure {
+    font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 16.5px;
+    fill: #EBD8B4;
+  }
+
+  .signoff {
+    font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font-weight: 600;
+    font-size: 21.5px;
+    fill: var(--cream);
+  }
+
+  .signoff .em {
+    font-weight: 500;
+    font-style: italic;
+    fill: var(--gold);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: halo-breathe 7s ease-in-out infinite alternate;
+    }
+    .ray {
+      animation: ray-drift 8s ease-in-out infinite alternate;
+    }
+    .ray:nth-child(2) { animation-duration: 9.5s; animation-delay: -3s; }
+    .ray:nth-child(3) { animation-duration: 7.5s; animation-delay: -5s; }
+    .ray:nth-child(4) { animation-duration: 10.5s; animation-delay: -2s; }
+    .surface-shine {
+      animation: shine-pulse 6.5s ease-in-out infinite alternate;
+    }
+    .bubble {
+      animation: bubble-rise var(--dur, 12s) linear var(--delay, 0s) infinite;
+    }
+
+    @keyframes halo-breathe {
+      from { opacity: 0.7; transform: scale(0.95); }
+      to   { opacity: 1;   transform: scale(1.05); }
+    }
+
+    @keyframes ray-drift {
+      from { opacity: 0.55; transform: translateX(-4px); }
+      to   { opacity: 1;    transform: translateX(4px); }
+    }
+
+    @keyframes shine-pulse {
+      from { opacity: 0.55; }
+      to   { opacity: 0.95; }
+    }
+
+    @keyframes bubble-rise {
+      0%   { transform: translate(0, 0); opacity: 0; }
+      8%   { opacity: 0.85; }
+      82%  { opacity: 0.8; }
+      100% { transform: translate(var(--sway, 5px), var(--rise, -240px)); opacity: 0; }
+    }
+  }
+</style>
+</head>
+<body>
+<main class="poster">
+  <svg viewBox="0 0 390 844" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="poster-title poster-desc" xmlns="http://www.w3.org/2000/svg">
+    <title id="poster-title">A Christmas surprise for Dad</title>
+    <desc id="poster-desc">Christmas 2026 · For Dad. Egypt 2027. Dad, this Christmas your gift is a trip to Egypt with me in 2027 — my treat. Just the two of us, and we’re going scuba diving in the Red Sea. You’ll fly from Paris, I’ll fly from London — and we’ll meet in Egypt. Merry Christmas, Dad. — Basile</desc>
+
+    <defs>
+      <linearGradient id="skyGrad" gradientUnits="userSpaceOnUse" x1="0" y1="-100" x2="0" y2="404">
+        <stop offset="0" stop-color="#FDF4E2"/>
+        <stop offset="0.42" stop-color="#FBE7C6"/>
+        <stop offset="0.72" stop-color="#F8D3A6"/>
+        <stop offset="1" stop-color="#F4BC86"/>
+      </linearGradient>
+
+      <radialGradient id="haloGrad" gradientUnits="userSpaceOnUse" cx="195" cy="322" r="160">
+        <stop offset="0" stop-color="#FFD9A0" stop-opacity="0.78"/>
+        <stop offset="0.48" stop-color="#FFCB8C" stop-opacity="0.36"/>
+        <stop offset="1" stop-color="#FFCB8C" stop-opacity="0"/>
+      </radialGradient>
+
+      <linearGradient id="sunGrad" gradientUnits="userSpaceOnUse" x1="0" y1="240" x2="0" y2="404">
+        <stop offset="0" stop-color="#F8AC70"/>
+        <stop offset="0.55" stop-color="#F08350"/>
+        <stop offset="1" stop-color="#E4633B"/>
+      </linearGradient>
+
+      <linearGradient id="duneFarGrad" gradientUnits="userSpaceOnUse" x1="0" y1="388" x2="0" y2="450">
+        <stop offset="0" stop-color="#F0BD86"/>
+        <stop offset="1" stop-color="#E2A268"/>
+      </linearGradient>
+
+      <linearGradient id="duneNearGrad" gradientUnits="userSpaceOnUse" x1="0" y1="408" x2="0" y2="452">
+        <stop offset="0" stop-color="#D99560"/>
+        <stop offset="1" stop-color="#C67A47"/>
+      </linearGradient>
+
+      <linearGradient id="seaGrad" gradientUnits="userSpaceOnUse" x1="0" y1="446" x2="0" y2="844">
+        <stop offset="0" stop-color="#187683"/>
+        <stop offset="0.18" stop-color="#12616F"/>
+        <stop offset="0.42" stop-color="#0C4C5B"/>
+        <stop offset="0.68" stop-color="#083948"/>
+        <stop offset="0.88" stop-color="#062D3B"/>
+        <stop offset="1" stop-color="#052531"/>
+      </linearGradient>
+
+      <linearGradient id="rayGrad" gradientUnits="userSpaceOnUse" x1="0" y1="446" x2="0" y2="800">
+        <stop offset="0" stop-color="#FFDFA3" stop-opacity="0.34"/>
+        <stop offset="0.55" stop-color="#FFDFA3" stop-opacity="0.10"/>
+        <stop offset="1" stop-color="#FFDFA3" stop-opacity="0"/>
+      </linearGradient>
+
+      <g id="bubble-shape">
+        <circle r="1" fill="#DDF3F0" fill-opacity="0.14" stroke="#E8F7F4" stroke-opacity="0.6" stroke-width="0.14"/>
+        <circle cx="-0.34" cy="-0.36" r="0.2" fill="#FFFFFF" fill-opacity="0.75"/>
+      </g>
+    </defs>
+
+    <!-- SKY -->
+    <g class="sky">
+      <rect x="-200" y="-200" width="790" height="660" fill="url(#skyGrad)"/>
+
+      <circle class="halo" cx="195" cy="322" r="160" fill="url(#haloGrad)"/>
+      <circle cx="195" cy="322" r="82" fill="url(#sunGrad)"/>
+
+      <!-- distant birds -->
+      <g fill="none" stroke="#8C5136" stroke-width="1.1" stroke-linecap="round" opacity="0.55">
+        <path d="M258 146 c3 -3 6 -3 8 0 c2 -3 5 -3 8 0"/>
+        <path d="M278 135 c2.4 -2.4 4.8 -2.4 6.4 0 c1.6 -2.4 4 -2.4 6.4 0"/>
+        <path d="M240 139 c2 -2 4 -2 5.4 0 c1.4 -2 3.4 -2 5.4 0"/>
+      </g>
+    </g>
+
+    <!-- PYRAMIDS -->
+    <g class="pyramids">
+      <!-- left pyramid -->
+      <path d="M78 331 L22 402 L78 402 Z" fill="#C27A4E"/>
+      <path d="M78 331 L78 402 L134 402 Z" fill="#9E5634"/>
+      <!-- right pyramid -->
+      <path d="M318 337 L262 402 L318 402 Z" fill="#C27A4E"/>
+      <path d="M318 337 L318 402 L370 402 Z" fill="#9E5634"/>
+      <!-- great pyramid -->
+      <path d="M195 270 L100 402 L195 402 Z" fill="#B8683E"/>
+      <path d="M195 270 L195 402 L290 402 Z" fill="#914729"/>
+    </g>
+
+    <!-- DUNES -->
+    <g class="dunes">
+      <path d="M-200 402 C-120 394 -40 400 30 397 C100 394 150 405 200 405 C255 405 310 393 380 396 C460 400 520 394 590 400 L590 470 L-200 470 Z" fill="url(#duneFarGrad)"/>
+      <path d="M-200 426 C-130 409 -50 417 20 421 C90 425 150 433 215 431 C285 429 340 413 420 418 C480 422 540 417 590 422 L590 470 L-200 470 Z" fill="url(#duneNearGrad)"/>
+    </g>
+
+    <!-- SEA -->
+    <g class="sea">
+      <path d="M-200 448 C-150 443 -100 451 -40 448 C20 445 70 452 130 448 C175 445 215 451 260 448 C310 445 350 451 400 448 C460 445 520 451 590 448 L590 1100 L-200 1100 Z" fill="url(#seaGrad)"/>
+      <path class="surface-shine" d="M-200 448 C-150 443 -100 451 -40 448 C20 445 70 452 130 448 C175 445 215 451 260 448 C310 445 350 451 400 448 C460 445 520 451 590 448" fill="none" stroke="#F8D9A3" stroke-width="1.3" stroke-linecap="round" opacity="0.75"/>
+
+      <!-- light rays -->
+      <g class="rays">
+        <path class="ray" d="M164 446 L180 446 L92 800 L18 800 Z" fill="url(#rayGrad)"/>
+        <path class="ray" d="M184 446 L198 446 L166 800 L128 800 Z" fill="url(#rayGrad)"/>
+        <path class="ray" d="M204 446 L220 446 L252 800 L204 800 Z" fill="url(#rayGrad)"/>
+        <path class="ray" d="M228 446 L240 446 L342 780 L288 780 Z" fill="url(#rayGrad)"/>
+      </g>
+
+      <!-- surface glints -->
+      <g fill="none" stroke="#FFE3AE" stroke-width="1.1" stroke-linecap="round" opacity="0.32">
+        <path d="M22 464 C34 459 46 461 56 465"/>
+        <path d="M300 462 C312 458 324 460 334 464"/>
+        <path d="M338 470 C346 467 354 468 361 471"/>
+      </g>
+
+      <!-- manta ray -->
+      <g class="manta" transform="translate(303 489) scale(0.84) rotate(-10)">
+        <path d="M0 -22
+                 C4 -22 7 -19 9 -15
+                 C20 -20 34 -22 47 -14
+                 C40 -6 30 -1 18 2
+                 C13 3 10 5 8 8
+                 C7 15 5 24 3 33
+                 C1 24 -1 15 -8 8
+                 C-10 5 -13 3 -18 2
+                 C-30 -1 -40 -6 -47 -14
+                 C-34 -22 -20 -20 -9 -15
+                 C-7 -19 -4 -22 0 -22 Z"
+              fill="#063541" fill-opacity="0.92"/>
+      </g>
+
+      <!-- little fish school -->
+      <g fill="#083B48" opacity="0.86">
+        <path d="M44 486 c4 -3 9 -3 13 0 c-4 3 -9 3 -13 0 z M44 486 l-5 -3 v6 z"/>
+        <path d="M60 476 c3.5 -2.6 7.8 -2.6 11.3 0 c-3.5 2.6 -7.8 2.6 -11.3 0 z M60 476 l-4.4 -2.6 v5.2 z"/>
+        <path d="M74 490 c4 -3 9 -3 13 0 c-4 3 -9 3 -13 0 z M74 490 l-5 -3 v6 z"/>
+        <path d="M88 479 c3.4 -2.5 7.6 -2.5 11 0 c-3.4 2.5 -7.6 2.5 -11 0 z M88 479 l-4.2 -2.5 v5 z"/>
+        <path d="M60 498 c3.2 -2.4 7.2 -2.4 10.4 0 c-3.2 2.4 -7.2 2.4 -10.4 0 z M60 498 l-4 -2.4 v4.8 z"/>
+      </g>
+
+      <!-- ambient bubbles from the reef (left) -->
+      <g class="bubbles-left">
+        <g transform="translate(27 774)"><g class="bubble" style="--rise:-315px; --sway:6px; --dur:16s; --delay:-2s"><use href="#bubble-shape" transform="scale(2.6)"/></g></g>
+        <g transform="translate(33 768)"><g class="bubble" style="--rise:-305px; --sway:-5px; --dur:18s; --delay:-7s"><use href="#bubble-shape" transform="scale(1.8)"/></g></g>
+        <g transform="translate(22 780)"><g class="bubble" style="--rise:-320px; --sway:7px; --dur:19.5s; --delay:-12s"><use href="#bubble-shape" transform="scale(2.1)"/></g></g>
+        <g transform="translate(36 772)"><g class="bubble" style="--rise:-310px; --sway:-4px; --dur:17s; --delay:-15.5s"><use href="#bubble-shape" transform="scale(1.4)"/></g></g>
+      </g>
+
+      <!-- bubbles from the diver (right) -->
+      <g class="bubbles-right">
+        <g transform="translate(357 690)"><g class="bubble" style="--rise:-238px; --sway:6px; --dur:12s; --delay:0s"><use href="#bubble-shape" transform="scale(3.4)"/></g></g>
+        <g transform="translate(361 692)"><g class="bubble" style="--rise:-240px; --sway:-5px; --dur:13.5s; --delay:-3s"><use href="#bubble-shape" transform="scale(2.2)"/></g></g>
+        <g transform="translate(354 688)"><g class="bubble" style="--rise:-236px; --sway:7px; --dur:11s; --delay:-5.5s"><use href="#bubble-shape" transform="scale(2.8)"/></g></g>
+        <g transform="translate(363 694)"><g class="bubble" style="--rise:-242px; --sway:-6px; --dur:14.5s; --delay:-8.5s"><use href="#bubble-shape" transform="scale(1.7)"/></g></g>
+        <g transform="translate(356 691)"><g class="bubble" style="--rise:-234px; --sway:5px; --dur:12.8s; --delay:-10.5s"><use href="#bubble-shape" transform="scale(4)"/></g></g>
+        <g transform="translate(365 693)"><g class="bubble" style="--rise:-240px; --sway:-4px; --dur:15s; --delay:-13s"><use href="#bubble-shape" transform="scale(1.5)"/></g></g>
+      </g>
+
+      <!-- COPY: message -->
+      <text class="message" x="195" y="534" text-anchor="middle">
+        <tspan x="195" dy="0">Dad, this Christmas your gift is a trip</tspan>
+        <tspan x="195" dy="30">to <tspan class="em">Egypt</tspan> with me in 2027 — my treat.</tspan>
+        <tspan x="195" dy="30">Just the two of us, and we’re going</tspan>
+        <tspan x="195" dy="30"><tspan class="em">scuba diving</tspan> in the Red Sea.</tspan>
+      </text>
+
+      <g class="divider">
+        <line x1="142" y1="650" x2="188" y2="650" stroke="#F0CE93" stroke-width="0.9" opacity="0.55"/>
+        <line x1="202" y1="650" x2="248" y2="650" stroke="#F0CE93" stroke-width="0.9" opacity="0.55"/>
+        <rect x="191.4" y="646.4" width="7.2" height="7.2" fill="#F0CE93" opacity="0.8" transform="rotate(45 195 650)"/>
+      </g>
+
+      <text class="departure" x="195" y="676" text-anchor="middle">
+        <tspan x="195" dy="0">You’ll fly from Paris, I’ll fly from London —</tspan>
+        <tspan x="195" dy="22.5">and we’ll meet in Egypt.</tspan>
+      </text>
+
+      <text class="signoff" x="195" y="744" text-anchor="middle">Merry Christmas, Dad.<tspan class="em"> — Basile</tspan></text>
+
+      <!-- diver -->
+      <g class="diver" transform="translate(354 712) rotate(-16) scale(0.92)">
+        <g fill="#031C25" stroke="#031C25" stroke-linecap="round" stroke-linejoin="round">
+          <!-- tank -->
+          <rect x="-10" y="-10.5" width="15" height="4.8" rx="2.4" stroke="none"/>
+          <rect x="-11.5" y="-10" width="2.6" height="3.8" rx="0.8" stroke="none"/>
+          <!-- hose -->
+          <path d="M-11.5 -6.6 C-16 -6.6 -20 -5.6 -20.4 -2.6" fill="none" stroke-width="1.3"/>
+          <!-- torso -->
+          <path d="M-12 -4.5 C-6 -7.5 2 -4.5 4.2 0.5 C2 5.8 -6 7.4 -11.4 3.2 C-13 1.2 -13 -2.4 -12 -4.5 Z" stroke="none"/>
+          <!-- head -->
+          <circle cx="-16.6" cy="-1.8" r="4.5" stroke="none"/>
+          <!-- mask -->
+          <rect x="-21.6" y="-4.2" width="4.4" height="2.6" rx="1.1" stroke="none" fill="#F3D9A4" fill-opacity="0.72"/>
+          <!-- arm reaching forward -->
+          <path d="M-10.5 1.4 C-15 2.6 -20 4.6 -25.6 4.8" fill="none" stroke-width="3.4"/>
+          <circle cx="-26" cy="4.8" r="1.9" stroke="none"/>
+          <!-- legs -->
+          <path d="M2.2 2.2 C8 2.4 12 2.6 16 3.4" fill="none" stroke-width="4"/>
+          <path d="M2.4 4.6 C7 5.8 11 6.8 15 7.8" fill="none" stroke-width="3.8"/>
+          <!-- fins -->
+          <path d="M13.6 1.4 L29.4 -1.2 C31.6 -0.6 31.6 1.6 29.4 2.6 L14.8 4.8 Z" stroke="none"/>
+          <path d="M13.8 6.2 L29.8 7.2 C32 8 31.8 10.2 29.4 10.8 L15.2 9.6 Z" stroke="none"/>
+        </g>
+      </g>
+
+      <!-- coral & reef bottom left -->
+      <g class="reef-left" fill="#02141C" stroke="#02141C" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-30 844 C-12 824 8 816 26 818 C44 814 60 826 74 844 Z" stroke="none"/>
+        <g fill="none">
+          <path d="M28 836 L28 802 M28 822 C18 814 14 804 16 792 M28 814 C38 806 42 796 40 784" stroke-width="3"/>
+          <path d="M56 842 C48 818 60 800 50 780" stroke-width="3.4"/>
+          <path d="M46 842 C40 826 44 812 36 802" stroke-width="2.6"/>
+          <path d="M66 841 C62 830 66 822 62 813" stroke-width="2.3"/>
+        </g>
+        <g stroke="none">
+          <circle cx="16" cy="792" r="1.9"/>
+          <circle cx="40" cy="784" r="1.9"/>
+          <circle cx="50" cy="780" r="2.1"/>
+          <circle cx="62" cy="813" r="1.7"/>
+        </g>
+        <!-- moray eel -->
+        <path d="M13 846 C35 832 44 812 32 792 C23 777 27 762 40 756" fill="none" stroke-width="10.5"/>
+        <path d="M32 757 C40 750 50 747 60 749 C55 752 50 754 44 755 C49 757 53 759 57 762 C49 765 41 764 35 762 Z" stroke="none"/>
+        <path d="M46 753.5 l1.6 2.8 l1.4 -2.4 z M51 751.8 l1.4 2.6 l1.4 -2.2 z" fill="#E9D3A2" stroke="none" opacity="0.85"/>
+        <circle cx="44.5" cy="753.6" r="1.15" fill="#F0C67C" stroke="none"/>
+      </g>
+
+      <!-- coral & reef bottom right -->
+      <g class="reef-right" fill="#02141C" stroke="#02141C" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M318 844 C324 824 338 816 354 819 C370 814 384 822 392 844 Z" stroke="none"/>
+        <g fill="none">
+          <path d="M344 838 L344 806 M344 822 C334 814 330 804 332 792 M344 814 C354 804 358 796 356 782" stroke-width="3.2"/>
+          <path d="M368 842 C360 814 374 792 364 768 C360 758 364 752 368 748" stroke-width="4"/>
+          <path d="M379 842 C385 812 373 790 383 764 C387 754 383 748 379 744" stroke-width="3.4"/>
+          <path d="M354 842 C350 830 354 820 348 812" stroke-width="2.4"/>
+          <path d="M326 840 L326 826 M333 840 L333 821 M340 840 L340 828" stroke-width="3"/>
+        </g>
+        <g stroke="none">
+          <circle cx="332" cy="792" r="2"/>
+          <circle cx="356" cy="782" r="2.1"/>
+          <circle cx="368" cy="748" r="2.3"/>
+          <circle cx="379" cy="744" r="2"/>
+        </g>
+      </g>
+
+      <!-- low seabed and sprigs -->
+      <g class="seabed" fill="#02141C">
+        <path d="M-200 838 C-120 830 -40 834 40 832 C120 830 180 839 250 836 C320 833 380 838 440 834 C500 830 550 836 590 834 L590 1046 L-200 1046 Z"/>
+        <g fill="none" stroke="#0A3E4B" stroke-width="2" stroke-linecap="round" opacity="0.85">
+          <path d="M132 838 L132 820 M132 830 C126 826 124 820 125 816 M132 826 C138 822 140 818 139 814"/>
+          <path d="M256 838 L256 818 M256 828 C250 824 248 818 249 814 M256 824 C262 820 264 816 263 812"/>
+          <path d="M198 838 L198 826 M198 832 C194 829 193 825 194 822"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- COPY: header & sign-off -->
+    <g class="copy-top">
+      <text class="kicker" x="196.4" y="62" text-anchor="middle">CHRISTMAS 2026 · FOR DAD</text>
+      <text class="headline" x="196.8" y="176" text-anchor="middle">EGYPT</text>
+      <text class="year" x="202" y="225" text-anchor="middle">2027</text>
+      <g stroke="#B86A45" stroke-width="0.9" opacity="0.55">
+        <line x1="106" y1="215" x2="128" y2="215"/>
+        <line x1="262" y1="215" x2="284" y2="215"/>
+      </g>
+    </g>
+  </svg>
+</main>
+</body>
+</html>
